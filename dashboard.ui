@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DashboardForm</class>
+ <widget class="QWidget" name="DashboardForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dashboard</string>
+  </property>
+
+  <layout class="QVBoxLayout" name="verticalLayout_main">
+
+   <!-- TOP BAR: Title + User + Logout -->
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_topbar">
+     <!-- App Title -->
+     <item>
+      <widget class="QLabel" name="label_appTitle">
+       <property name="text">
+        <string>&lt;h2&gt;Main Dashboard&lt;/h2&gt;</string>
+       </property>
+      </widget>
+     </item>
+
+     <item>
+      <spacer name="horizontalSpacer_top_mid">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+
+     <!-- User Info -->
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout_user">
+       <item>
+        <widget class="QLabel" name="label_loggedInAs">
+         <property name="text">
+          <string>Logged in as:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_usernameValue">
+         <property name="text">
+          <string>username_here</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-weight: bold;</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+
+     <!-- Logout button -->
+     <item>
+      <widget class="QPushButton" name="pushButton_logout">
+       <property name="text">
+        <string>Logout</string>
+       </property>
+       <property name="minimumWidth">
+        <number>90</number>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+
+   <!-- MAIN CONTENT SPLIT: LEFT MENU + RIGHT CONTENT -->
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_mainContent">
+
+     <!-- LEFT SIDE MENU -->
+     <item>
+      <widget class="QGroupBox" name="groupBox_menu">
+       <property name="title">
+        <string>Menu</string>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_menu">
+
+        <item>
+         <widget class="QPushButton" name="pushButton_home">
+          <property name="text">
+           <string>Home</string>
+          </property>
+          <property name="checkable">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QPushButton" name="pushButton_users">
+          <property name="text">
+           <string>Users</string>
+          </property>
+          <property name="checkable">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QPushButton" name="pushButton_reports">
+          <property name="text">
+           <string>Reports</string>
+          </property>
+          <property name="checkable">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QPushButton" name="pushButton_settings">
+          <property name="text">
+           <string>Settings</string>
+          </property>
+          <property name="checkable">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <spacer name="verticalSpacer_menu_bottom">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+
+       </layout>
+      </widget>
+     </item>
+
+     <!-- RIGHT SIDE CONTENT AREA -->
+     <item>
+      <widget class="QGroupBox" name="groupBox_content">
+       <property name="title">
+        <string>Overview</string>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_content">
+
+        <!-- TOP ROW CARDS (small stats) -->
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_cards">
+
+          <item>
+           <widget class="QGroupBox" name="groupBox_totalUsers">
+            <property name="title">
+             <string>Total Users</string>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_totalUsers">
+             <item>
+              <widget class="QLabel" name="label_totalUsers">
+               <property name="text">
+                <string>0</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">font-size: 18pt; font-weight: bold;</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+
+          <item>
+           <widget class="QGroupBox" name="groupBox_activeUsers">
+            <property name="title">
+             <string>Active Users</string>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_activeUsers">
+             <item>
+              <widget class="QLabel" name="label_activeUsers">
+               <property name="text">
+                <string>0</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">font-size: 18pt; font-weight: bold;</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+
+          <item>
+           <widget class="QGroupBox" name="groupBox_newToday">
+            <property name="title">
+             <string>New Today</string>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_newToday">
+             <item>
+              <widget class="QLabel" name="label_newToday">
+               <property name="text">
+                <string>0</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">font-size: 18pt; font-weight: bold;</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+
+         </layout>
+        </item>
+
+        <!-- TABLE / DETAILS AREA -->
+        <item>
+         <widget class="QGroupBox" name="groupBox_details">
+          <property name="title">
+           <string>Details</string>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_details">
+           <item>
+            <widget class="QTableWidget" name="tableWidget_data">
+             <property name="columnCount">
+              <number>3</number>
+             </property>
+             <property name="rowCount">
+              <number>0</number>
+             </property>
+             <column>
+              <property name="text">
+               <string>ID</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Name</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Status</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+
+       </layout>
+      </widget>
+     </item>
+
+    </layout>
+   </item>
+
+   <!-- STATUS BAR LABEL -->
+   <item>
+    <widget class="QLabel" name="label_status">
+     <property name="text">
+      <string>Ready</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: gray;</string>
+     </property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

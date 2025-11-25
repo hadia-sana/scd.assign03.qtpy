@@ -1,0 +1,357 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RegistrationForm</class>
+ <widget class="QWidget" name="RegistrationForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>640</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Registration Form</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_main">
+   <!-- HEADER -->
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout_header">
+     <item>
+      <spacer name="horizontalSpacer_left">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QLabel" name="label_title">
+       <property name="text">
+        <string>&lt;h2&gt;User Registration&lt;/h2&gt;</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer_right">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+
+   <!-- GROUP BOX MAIN -->
+   <item>
+    <widget class="QGroupBox" name="groupBox_registration">
+     <property name="title">
+      <string>Registration Details</string>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_group">
+
+      <!-- Row 1: Full Name, Email -->
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout_row1">
+        <!-- Full Name -->
+        <item>
+         <layout class="QFormLayout" name="formLayout_fullname">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_fullname">
+            <property name="text">
+             <string>Full Name:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEdit_fullname">
+            <property name="placeholderText">
+             <string>Enter your full name</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+
+        <!-- Email -->
+        <item>
+         <layout class="QFormLayout" name="formLayout_email">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_email">
+            <property name="text">
+             <string>Email:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEdit_email">
+            <property name="placeholderText">
+             <string>example@domain.com</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+
+      <!-- Row 2: Username, Phone -->
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout_row2">
+        <!-- Username -->
+        <item>
+         <layout class="QFormLayout" name="formLayout_username">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_username">
+            <property name="text">
+             <string>Username:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEdit_username">
+            <property name="placeholderText">
+             <string>Choose a username</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+
+        <!-- Phone -->
+        <item>
+         <layout class="QFormLayout" name="formLayout_phone">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_phone">
+            <property name="text">
+             <string>Phone:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEdit_phone">
+            <property name="placeholderText">
+             <string>03xx-xxxxxxx</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+
+      <!-- Row 3: Password, Confirm Password -->
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout_row3">
+        <!-- Password -->
+        <item>
+         <layout class="QFormLayout" name="formLayout_password">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_password">
+            <property name="text">
+             <string>Password:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEdit_password">
+            <property name="echoMode">
+             <enum>QLineEdit::Password</enum>
+            </property>
+            <property name="placeholderText">
+             <string>Enter password</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+
+        <!-- Confirm Password -->
+        <item>
+         <layout class="QFormLayout" name="formLayout_confirmPassword">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_confirmPassword">
+            <property name="text">
+             <string>Confirm Password:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="lineEdit_confirmPassword">
+            <property name="echoMode">
+             <enum>QLineEdit::Password</enum>
+            </property>
+            <property name="placeholderText">
+             <string>Re-enter password</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+
+      <!-- Row 4: Gender, Date of Birth -->
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout_row4">
+        <!-- Gender -->
+        <item>
+         <layout class="QFormLayout" name="formLayout_gender">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_gender">
+            <property name="text">
+             <string>Gender:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="comboBox_gender">
+            <item>
+             <property name="text">
+              <string>Male</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Female</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Other</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </item>
+
+        <!-- Date of Birth -->
+        <item>
+         <layout class="QFormLayout" name="formLayout_dob">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_dob">
+            <property name="text">
+             <string>Date of Birth:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QDateEdit" name="dateEdit_dob">
+            <property name="calendarPopup">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+
+      <!-- Row 5: Address (full width) -->
+      <item>
+       <layout class="QFormLayout" name="formLayout_address">
+        <item row="0" column="0">
+         <widget class="QLabel" name="label_address">
+          <property name="text">
+           <string>Address:</string>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="1">
+         <widget class="QTextEdit" name="textEdit_address">
+          <property name="placeholderText">
+           <string>Enter your full address</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+
+      <!-- Buttons Row -->
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout_buttons">
+        <item>
+         <spacer name="horizontalSpacer_buttons_left">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>40</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_register">
+          <property name="text">
+           <string>Register</string>
+          </property>
+          <property name="minimumWidth">
+           <number>120</number>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_clear">
+          <property name="text">
+           <string>Clear</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="horizontalSpacer_buttons_right">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>40</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </item>
+
+     </layout>
+    </widget>
+   </item>
+
+   <!-- STATUS LABEL -->
+   <item>
+    <widget class="QLabel" name="label_status">
+     <property name="text">
+      <string/>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: red;</string>
+     </property>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
